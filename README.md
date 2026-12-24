@@ -11,7 +11,7 @@ Logs in via QR code (same as WhatsApp Web). Auth state is saved locally so you o
 
 ```bash
 # 1. Clone / download this repo
-git clone https://github.com/JohnVeds15/whatsapp-personal-bot
+git clone https://github.com/MegaStretch23/whatsapp-personal-bot
 cd whatsapp-personal-bot
 
 # 2. Install dependencies  (Node.js 18+ required)
